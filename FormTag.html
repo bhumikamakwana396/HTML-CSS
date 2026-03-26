@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Form Tag</title>
+</head>
+<body>
+	<form>
+		<fieldset>
+				<legend>Registration Form</legend>
+			
+			Id: <input type="textbox" name="id" placeholder="Enter id"/><br/><br/>
+			Name: <input type="textbox" name="name" placeholder="Enter name"/><br/><br/>
+			Address: <textarea name="address" placeholder="Enter address"></textarea><br/><br/>
+			Gender: <input type="radio" name="gender" value="m" checked="true"/>Male
+					<input type="radio" name="gender" value="f" />Female
+					<input type="radio" name="gender" value="o" />Other<br/></br>
+			Email: <input type="Email" name="email"/>
+			<br/><br/>
+			Password: <input type="Password" name="Password"/>
+			<br/><br/>
+			Age: <input type="number" name="age"/>
+			<br/><br/>
+			Country: <select>
+						<option>Select Country
+							<optgroup label="India">
+								<option>Gujrat</option>
+								<option>Rajsthan</option>
+								<option>Goa</option>
+							</optgroup>
+						</option>
+						<option>USA</option>
+						<option>UK</option>
+					</select><br/><br/>
+
+			Hobbie:<input type="checkbox" name="hobbie" value="coding" checked="true">Coding
+					<input type="checkbox" name="hobbie" value="playing">Playing
+					<input type="checkbox" name="hobbie" value="singing">Singing <br/><br/>
+			Select Photo: <input type="file" name="myimage"><br/><br/>
+
+			Faviorate Color:<input type="Color" name="mycolor"/>	
+			<br/><br/>
+			<input type="submit" name="submit" />
+			<input type="reset" name="reset"/>
+			
+			</fieldset>
+
+	</form>
+</body>
+</html>

@@ -1,0 +1,109 @@
+*{
+	margin: 0px;
+	padding: 0px;
+	font-family: sans-serif;
+	text-decoration: none;
+	list-style: none;
+}
+.header
+{
+	width: 100%;
+	box-shadow: 0px 2px 10px 0px #ccc;
+	display: flex;
+	justify-content: space-between;
+}
+.headerLeft
+{
+	width: 48%;
+	margin-left: 2%;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+
+}
+.menu>ul
+{
+	display: flex;
+	gap:30px;
+}
+.menu>ul>li a
+{
+	font-size: 14px;
+	color: black;
+	font-weight: bold;
+}
+.headerRight
+{
+	width: 45%;
+	display: flex;
+	align-items: center;
+	margin: 2%;
+	justify-content: space-between;
+	
+}
+.headerRight form{
+	width: 70%;
+	display: flex;
+	border: 1px solid #ccc;
+	border-radius: 5px;
+}
+.headerRight form button
+{
+	 width: 10%;
+	 background: transparent;
+	 border: none;
+}
+.headerRight form input{
+	width: 90%;
+	height: 30px;
+	border: none;
+}
+.profile ul{
+	display: flex;
+	justify-content: center;
+	gap: 14px;
+}
+.profile ul li{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 3px;
+	font-size: 12px;
+}
+
+.banner
+{
+	width: 100%;
+}
+.banner img{
+	width: 100%;
+	margin-top: 50px;
+
+}
+.brandSection
+{
+	width: 100%;
+	text-transform: uppercase;
+	padding: 80px 0px;
+}
+.brandSection h2
+{
+	padding-left: 30px;
+	font-size: 27px;
+	letter-spacing: 5px;
+	color:darkslategray;
+}
+.brandRow
+{
+	width: 100%;
+	display: flex;
+	margin-top: 50px;
+	gap: 1%;
+}
+.brandItems
+{
+	width: 17%;
+}
+.brandItems img{
+	width: 100%;
+}

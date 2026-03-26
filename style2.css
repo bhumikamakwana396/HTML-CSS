@@ -1,0 +1,36 @@
+.main p{
+	font-size: 30px;
+	color: darkred;
+}
+p{
+	font-size: 20px;
+	color: green;
+}
+.main p:first-child
+{
+	color: blue;
+}
+.main p:last-child
+{
+	color: purple;
+}
+.main p:nth-child(1)
+{
+	font-style: italic;
+}
+.main p:nth-child(2)
+{
+	font-style: oblique;
+}
+
+.hoverBox
+{
+	width: 300px;
+	height: 300px;
+	background: lightcoral;
+	transition: 2s;
+}
+.hoverBox:hover{
+	background: lightgreen;
+	color: white;
+}
